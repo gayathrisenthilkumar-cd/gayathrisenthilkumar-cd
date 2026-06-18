@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Gayathri 👋
 
-<!--
-**gayathrisenthilkumar-cd/gayathrisenthilkumar-cd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Full Stack Java Developer
 
-Here are some ideas to get you started:
+## Skills
+- Java
+- Spring Boot
+- SQL
+- HTML
+- CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- ABC_Dinein_App
+- DrugStoreManagement (Project Experience)
+- Trading Project
+
+## Currently Learning
+- Full Stack Java Development
+- Spring Boot
+- REST APIs
+
+## Contact
+📧 gayathrisenthil0512@gmail.com
